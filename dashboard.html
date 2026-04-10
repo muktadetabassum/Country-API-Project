@@ -1,0 +1,168 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 p-6">
+
+<div class="max-w-7xl mx-auto">
+
+    <!-- Header -->
+    <header class="flex justify-between items-center mb-8">
+        <h1 class="text-2xl font-semibold">Dashboard</h1>
+
+        <div class="flex items-center gap-4">
+            <!-- <button class="p-2 hover:bg-gray-100 rounded-full">
+                <small>🔔</small>
+            </button> -->
+
+            <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-semibold">
+                M
+            </div>
+        </div>
+    </header>
+
+    <!-- Top Cards -->
+    <div class="grid grid-cols-4 gap-6 mb-10">
+
+        <!-- Card -->
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <p class="text-gray-500 text-sm mb-2">TOTAL TASK</p>
+            <div class="flex justify-between items-center">
+                <div>
+                    <h2 class="text-3xl font-semibold">3</h2>
+                    <p class="text-gray-400 text-sm">11 last month</p>
+                </div>
+                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                    📋
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <p class="text-gray-500 text-sm mb-2">COMPLETED TASK</p>
+            <div class="flex justify-between items-center">
+                <div>
+                    <h2 class="text-3xl font-semibold">1</h2>
+                    <p class="text-gray-400 text-sm">11 last month</p>
+                </div>
+                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                    ✅
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <p class="text-gray-500 text-sm mb-2">TASK IN PROGRESS</p>
+            <div class="flex justify-between items-center">
+                <div>
+                    <h2 class="text-3xl font-semibold">1</h2>
+                    <p class="text-gray-400 text-sm">11 last month</p>
+                </div>
+                <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center">
+                    ⏳
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <p class="text-gray-500 text-sm mb-2">TODOS</p>
+            <div class="flex justify-between items-center">
+                <div>
+                    <h2 class="text-3xl font-semibold">1</h2>
+                    <p class="text-gray-400 text-sm">11 last month</p>
+                </div>
+                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                    📝
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="grid grid-cols-2 gap-8">
+
+        <!-- Today's Tasks -->
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h2 class="text-lg font-semibold mb-6">Today's Tasks</h2>
+
+            <div class="space-y-4">
+
+                <div class="flex justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+                        <span>Complete project proposal</span>
+                    </div>
+                    <span class="text-green-500 text-sm">High</span>
+                </div>
+
+                <div class="flex justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-2 h-2 bg-yellow-500 rounded-full"></div>
+                        <span>Review team updates</span>
+                    </div>
+                    <span class="text-yellow-500 text-sm">Normal</span>
+                </div>
+
+                <div class="flex justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                        <span>Prepare for client meeting</span>
+                    </div>
+                    <span class="text-blue-500 text-sm">Low</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- All Tasks -->
+        <div class="bg-white p-6 rounded-xl shadow-sm">
+            <h2 class="text-lg font-semibold mb-6">All Tasks</h2>
+
+            <!-- Table Header -->
+            <div class="grid grid-cols-4 text-sm text-gray-400 mb-4">
+                <div>TASK TITLE</div>
+                <div>PRIORITY</div>
+                <div>TEAM</div>
+                <div>CREATED</div>
+            </div>
+
+            <!-- Row 1 -->
+            <div class="grid grid-cols-4 items-center mb-4">
+
+                <div class="flex items-center gap-2">
+                    <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+                    <span>Test Low Task</span>
+                </div>
+
+                <div>
+                    <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-sm">
+                        Low
+                    </span>
+                </div>
+
+                <div class="flex -space-x-2">
+                    <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white text-sm border-2 border-white">CA</div>
+                    <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white text-sm border-2 border-white">MA</div>
+                    <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center text-white text-sm border-2 border-white">RA</div>
+                </div>
+
+                <div class="text-gray-400 text-sm">
+                    9 months ago
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
